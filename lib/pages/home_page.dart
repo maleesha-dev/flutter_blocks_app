@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_blocks_app/widgets/icon_card.dart';
+import 'package:flutter_blocks_app/widgets/large_container.dart';
 import 'package:flutter_blocks_app/widgets/small_container.dart';
 
 class HomePage extends StatelessWidget {
@@ -67,13 +69,55 @@ class HomePage extends StatelessWidget {
                 children: [
                   SmallContainer(
                     title: "Scaffold",
-                    description: "which displays the AppBar in its Scaffold.appBar slot.",
+                    description: "Which displays the AppBar in its Scaffold.appBar slot.",
                   ),
                   SmallContainer(
                     title: "IconButton",
-                    description: "which is used with actions to show buttons on the app bar.",
+                    description: "Which is used with actions to show buttons on the app bar.",
                   ),
                 ],
+              ),
+              SizedBox(
+                height: 20,
+              ),
+              LargeContainer(
+                title: "ListTile layout",
+                description: "If the way ListTile pads and positions its elements isn't quite what you're looking for, it's easy to create custom list items with a combination of other widgets, such as Rows and Columns.",
+              ),
+              SizedBox(
+                height: 20,
+              ),
+              LargeContainer(
+                title: "ListTile",
+                description: "Wrapping a large number of ListTiles individually with Materials is expensive. Consider only wrapping the ListTiles that require it or include a common Material ancestor where possible.",
+              ),
+              SizedBox(
+                height: 20,
+              ),
+              Row(
+                mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                children: [
+                  IconCard(
+                    bgColor: Colors.lightBlue,
+                    iconName: Icons.laptop_chromebook_outlined,
+                    iconColor: Colors.black,
+                  ),
+                  IconCard(
+                    bgColor: Colors.indigoAccent,
+                    iconName: Icons.phone_android,
+                    iconColor: Colors.black,
+                  ),
+                ],
+              ),
+              SizedBox(
+                height: 20,
+              ),
+              Divider(
+                color: Colors.black54,
+                thickness: 5,
+              ),
+              SizedBox(
+                height: 60,
               ),
             ],
           ),

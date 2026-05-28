@@ -33,6 +33,7 @@ class SmallContainer extends StatelessWidget {
               height: 10,
             ),
             Text(description,
+              textAlign: TextAlign.justify,
               style: TextStyle(
                 fontSize: 18,
                 color: Color(0xffe4e6eb),
