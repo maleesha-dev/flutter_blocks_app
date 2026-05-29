@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_blocks_app/widgets/icon_card.dart';
 import 'package:flutter_blocks_app/widgets/large_container.dart';
 import 'package:flutter_blocks_app/widgets/small_container.dart';
+import 'package:flutter_blocks_app/widgets/social_icon_box.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
@@ -110,14 +111,54 @@ class HomePage extends StatelessWidget {
                 ],
               ),
               SizedBox(
-                height: 20,
+                height: 35,
               ),
               Divider(
-                color: Colors.black54,
+                color: Colors.white30,
                 thickness: 5,
               ),
               SizedBox(
-                height: 60,
+                height: 25,
+              ),
+              Text("Flutter Blocks App",
+                style: TextStyle(
+                  fontSize: 22,
+                  color: Color(0xffe4e6eb),
+                  fontWeight: FontWeight.w600,
+                ),
+              ),
+              SizedBox(
+                height: 10,
+              ),
+              Text("Ready to build beautiful, multiplatform apps from a single codebase? First, set up your Flutter environment, then follow the Flutter learning pathway.Once you understand that Constraints flow down. Sizes flow up. Parents set positions, then you are well on your way to understanding Flutter's layout model.",
+                textAlign: TextAlign.justify,
+                style: TextStyle(
+                  fontSize: 15,
+                  color: Color(0xffe4e6eb),
+                  fontWeight: FontWeight.w400,
+                ),
+              ),
+              SizedBox(
+                height: 30,
+              ),
+              Row(
+                mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                children: [
+                  SocialIconBox(
+                    socialIcon: Icons.facebook_outlined,
+                  ),SocialIconBox(
+                    socialIcon: Icons.telegram_outlined,
+                  ),SocialIconBox(
+                    socialIcon: Icons.email,
+                  ),SocialIconBox(
+                    socialIcon: Icons.map_rounded,
+                  ),SocialIconBox(
+                    socialIcon: Icons.location_history,
+                  ),
+                ],
+              ),
+              SizedBox(
+                height: 50,
               ),
             ],
           ),
